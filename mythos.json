@@ -1,0 +1,510 @@
+[
+  {
+    "id": "_meta",
+    "name": "Mythos",
+    "author": "JT",
+    "firstNight": [
+      "dusk",
+      "minioninfo",
+      "demoninfo",
+      "carlsanford",
+      "psychiatrist",
+      "nun",
+      "nathanielrhodes",
+      "servantofrlyeh",
+      "wilburwhateley",
+      "asylumguard",
+      "cryptographer",
+      "miskatonicscholar",
+      "heresiographer",
+      "dawn",
+      "deeponehybrid"
+    ],
+    "otherNight": [
+      "dusk",
+      "psychiatrist",
+      "nun",
+      "servantofrlyeh",
+      "wilburwhateley",
+      "silvertwilightacolyte",
+      "nyarlathotep",
+      "asenathwaite",
+      "carlsanford",
+      "riteoftheyellowsign",
+      "dagonscall",
+      "invocationofthegateway",
+      "deeponehybrid",
+      "medium",
+      "director",
+      "asylumguard",
+      "archaeologist",
+      "expeditionleader",
+      "journalist",
+      "heresiographer",
+      "dawn"
+    ]
+  },
+  {
+    "id": "cryptographer",
+    "name": "Cryptographer",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "Show the written phrase.",
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "You start knowing a cryptic phrase describing player alignment. Deciphering it is up to you.",
+    "image": "https://icons.clocktowerleam.com/investigator.png"
+  },
+  {
+    "id": "miskatonicscholar",
+    "name": "Miskatonic Scholar",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "Show the three character tokens.",
+    "otherNightReminder": "",
+    "reminders": [
+      "Know"
+    ],
+    "setup": false,
+    "ability": "You start knowing three characters, exactly one of which is in play.",
+    "image": "https://icons.clocktowerleam.com/mythos/miskatonicscholar.png"
+  },
+  {
+    "id": "nathanielrhodes",
+    "name": "Nathaniel Rhodes",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "Either show the Ritual token or give a finger signal. Put Nathaniel Rhodes to sleep. If Carl Sanford is in play, wake them up. Show the *THIS PLAYER IS* and Nathaniel Rhodes tokens and point to Nathaniel Rhodes.",
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "(Cultist) You start knowing which Ritual is in play or how many Cultists are in play. Carl Sanford knows who you are.",
+    "image": "https://icons.clocktowerleam.com/librarian.png"
+  },
+  {
+    "id": "nun",
+    "name": "Nun",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "The Nun chooses a player. If they chose a good player: mark that player as *SAFE*. :reminder: If they chose an evil player: Put the Nun to sleep. Wake the target and show the *THIS PLAYER IS* and Nun tokens and point to the Nun.",
+    "otherNightReminder": "The Nun chooses a player. If they chose a good player: mark that player as *SAFE*. :reminder: If they chose an evil player: Put the Nun to sleep. Wake the target and show the *THIS PLAYER IS* and Nun tokens and point to the Nun.",
+    "reminders": [
+      "Safe"
+    ],
+    "setup": false,
+    "ability": "Each night, choose a player (not yourself): if good, they are safe from evil abilities until dusk; if evil, they learn who you are.",
+    "image": "https://icons.clocktowerleam.com/mythos/nun.png"
+  },
+  {
+    "id": "asylumguard",
+    "name": "Asylum Guard",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "Give a finger signal.",
+    "otherNightReminder": "Give a finger signal.",
+    "reminders": [],
+    "setup": true,
+    "ability": "Each night, you learn the number of insane players. [-1 Outsider]",
+    "image": "https://icons.clocktowerleam.com/mythos/asylumguard.png"
+  },
+  {
+    "id": "heresiographer",
+    "name": "Heresiographer",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "The Heresiographer chooses a player. Nod if they are a Cultist.",
+    "otherNightReminder": "The Heresiographer chooses a player. Nod if they are a Cultist.",
+    "reminders": [],
+    "setup": false,
+    "ability": "Each night, choose a player: you learn if they are a Cultist.",
+    "image": "https://icons.clocktowerleam.com/heretic.png"
+  },
+  {
+    "id": "psychiatrist",
+    "name": "Psychiatrist",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "The Psychiatrist chooses a living player. :reminder:",
+    "otherNightReminder": "The Psychiatrist chooses a living player. :reminder:",
+    "reminders": [
+      "Sane"
+    ],
+    "setup": false,
+    "ability": "Each night, choose a player (not yourself): they are sane until dusk.",
+    "image": "https://icons.clocktowerleam.com/mythos/psychiatrist.png"
+  },
+  {
+    "id": "archaeologist",
+    "name": "Archaeologist",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "",
+    "otherNightReminder": "Wake the Archaeologist and give them their information.",
+    "reminders": [],
+    "setup": false,
+    "ability": "Each night*, you learn something that happened yesterday.",
+    "image": "https://icons.clocktowerleam.com/chambermaid.png"
+  },
+  {
+    "id": "expeditionleader",
+    "name": "Expedition Leader",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "",
+    "otherNightReminder": "The Expedition Leader chooses a living player. Give a finger signal. If they chose a Minion: Put the Expedition Leader to sleep. Wake the target and show the *THIS PLAYER IS* and Expedition Leader tokens and point to the Expedition Leader.",
+    "reminders": [],
+    "setup": false,
+    "ability": "Each night*, choose a living player (not yourself): learn how many steps from that player to the nearest living Minion. If zero, they learn who you are.",
+    "image": "https://icons.clocktowerleam.com/slayer.png"
+  },
+  {
+    "id": "medium",
+    "name": "Medium",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "",
+    "otherNightReminder": "The Medium either shakes their head no or points at any dead player. If they pointed at a good player, put the Medium's *COMMUNING* reminder by the chosen player's character token. :reminder: (The Medium may need to be woken again tonight to use the ability.) If they pointed at an evil player, mark the Medium with the *INSANE* reminder. :reminder:",
+    "reminders": [
+      "Communing",
+      "Insane"
+    ],
+    "setup": false,
+    "ability": "Each night*, you may choose a dead player: if good, you gain their ability until dusk; if evil, you become insane.",
+    "image": "https://icons.clocktowerleam.com/fortuneteller.png"
+  },
+  {
+    "id": "journalist",
+    "name": "Journalist",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "",
+    "otherNightReminder": "If the Journalist learned something today, wake another living player and tell them the same thing.",
+    "reminders": [
+      "Tipped off",
+      "No Ability"
+    ],
+    "setup": false,
+    "ability": "Once per game, during the day, privately visit the Storyteller to learn some news. Tonight, another living player learns the same news.",
+    "image": "https://icons.clocktowerleam.com/mythos/journalist.png"
+  },
+  {
+    "id": "redeemedcultist",
+    "name": "Redeemed Cultist",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Poisoned",
+      "Decoy"
+    ],
+    "setup": false,
+    "ability": "(Cultist) The first time the Demon kills you, you survive and the Demon is poisoned until the end of tomorrow night. From now on, you register as a Minion.",
+    "image": "https://icons.clocktowerleam.com/cultleader.png"
+  },
+  {
+    "id": "lighthousekeeper",
+    "name": "Lighthouse Keeper",
+    "edition": "mythos",
+    "team": "townsfolk",
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Sane & Safe",
+      "Sane & Safe"
+    ],
+    "setup": false,
+    "ability": "While you are sane, your neighbours are sane and cannot die in the night.",
+    "image": "https://icons.clocktowerleam.com/hermit.png"
+  },
+  {
+    "id": "director",
+    "name": "Director",
+    "edition": "mythos",
+    "team": "outsider",
+    "firstNightReminder": "",
+    "otherNightReminder": "The Director chooses a living player. :reminder:",
+    "reminders": [
+      "Chosen",
+      "Nominated a Neighbour",
+      "Not Nominated a Neighbour"
+    ],
+    "setup": false,
+    "ability": "Each night*, choose a living player (not yourself): they must nominate a neighbour for execution tomorrow if possible, or might be executed.",
+    "image": "https://icons.clocktowerleam.com/mythos/director.png"
+  },
+  {
+    "id": "actor",
+    "name": "Actor",
+    "edition": "mythos",
+    "team": "outsider",
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "If you are mad you are an Outsider, your team loses.",
+    "image": "https://icons.clocktowerleam.com/mythos/actor.png"
+  },
+  {
+    "id": "falsewitness",
+    "name": "False Witness",
+    "edition": "mythos",
+    "team": "outsider",
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Misled",
+      "Misled"
+    ],
+    "setup": false,
+    "ability": "(Cultist) Your neighbours may receive false information. If you die by execution, your nearest Townsfolk neighbour might also die.",
+    "image": "https://icons.clocktowerleam.com/mythos/falsewitness.png"
+  },
+  {
+    "id": "madman",
+    "name": "Madman",
+    "edition": "mythos",
+    "team": "outsider",
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Is The Madman",
+      "Insane"
+    ],
+    "setup": false,
+    "ability": "You do not know you are the Madman. You think you are a different character, but you are not. You are insane.",
+    "image": "https://icons.clocktowerleam.com/mythos/madman.png",
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-disabled"
+      },
+      {
+        "type": "reveal",
+        "name": "replace-character"
+      }
+    ]
+  },
+  {
+    "id": "thekinginyellow",
+    "name": "The King in Yellow",
+    "edition": "mythos",
+    "team": "minion",
+    "firstNightReminder": "",
+    "otherNightReminder": "",
+    "reminders": [
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane"
+    ],
+    "setup": true,
+    "ability": "If there are 5 or fewer players alive, all good living players become insane. If the Director ever chooses the Actor, evil wins. [+the Director]",
+    "image": "https://icons.clocktowerleam.com/vizier.png"
+  },
+  {
+    "id": "wilburwhateley",
+    "name": "Wilbur Whateley",
+    "edition": "mythos",
+    "team": "minion",
+    "firstNightReminder": "If there is a Madman in play, show the *THIS PLAYER IS* info token and the Madman token, then point to the Madman. Wilbur Whateley chooses a player. :reminder:",
+    "otherNightReminder": "If an Outsider died today, mark whichever player is currently insane with a *PERMANENTLY INSANE* reminder. :reminder: Wilbur Whateley chooses a player. :reminder:",
+    "reminders": [
+      "Insane",
+      "Permanently Insane",
+      "Permanently Insane",
+      "Permanently Insane",
+      "Permanently Insane"
+    ],
+    "setup": false,
+    "ability": "Each night, choose a player: they are insane until dusk. If an Outsider died today, this insanity is permanent. You know who the Madman is.",
+    "image": "https://icons.clocktowerleam.com/harpy.png"
+  },
+  {
+    "id": "silvertwilightacolyte",
+    "name": "Silver Twilight Acolyte",
+    "edition": "mythos",
+    "team": "minion",
+    "firstNightReminder": "",
+    "otherNightReminder": "If the Silver Twilight Acolyte became the Demon today, show them the *YOU ARE* token, then the Carl Sanford character token.",
+    "reminders": [
+      "Is The Demon"
+    ],
+    "setup": false,
+    "ability": "(Cultist) If there are 5 or more players alive & the Demon dies, you become Carl Sanford (Travellers don't count). You may not change the Ritual.",
+    "image": "https://icons.clocktowerleam.com/wraith.png"
+  },
+  {
+    "id": "deeponehybrid",
+    "name": "Deep One Hybrid",
+    "edition": "mythos",
+    "team": "minion",
+    "firstNightReminder": "Announce the Deep One Hybrid player to the group.",
+    "otherNightReminder": "The Deep One Hybrid might choose a player. :reminder: :reminder:",
+    "reminders": [
+      "Dead",
+      "No Ability",
+      "Survives Execution"
+    ],
+    "setup": true,
+    "ability": "Once per game, choose a player: they die. All players know you are the Deep One Hybrid. You cannot die by execution if nominated by a Townsfolk. [+1 Outsider]",
+    "image": "https://icons.clocktowerleam.com/summoner.png"
+  },
+  {
+    "id": "servantofrlyeh",
+    "name": "Servant of R’lyeh",
+    "edition": "mythos",
+    "team": "minion",
+    "firstNightReminder": "Mark the Servant of R’lyeh with the *DAY 1* reminder. :reminder:",
+    "otherNightReminder": "Replace the reminder token. :reminder:",
+    "reminders": [
+      "Day 1",
+      "Day 2",
+      "Day 3",
+      "Day 4",
+      "Day 5"
+    ],
+    "setup": false,
+    "ability": "Good players may only nominate players within X seats of themselves, where X is the current day number.",
+    "image": "https://icons.clocktowerleam.com/fearmonger.png"
+  },
+  {
+    "id": "nyarlathotep",
+    "name": "Nyarlathotep",
+    "edition": "mythos",
+    "team": "demon",
+    "firstNightReminder": "",
+    "otherNightReminder": "If a player is marked with the *VISION TONIGHT* reminder, you may wake them and show them a vision. Put them to sleep. Nyarlathotep chooses a player. :reminder:",
+    "reminders": [
+      "Survives Execution",
+      "Dead",
+      "Vision Tonight"
+    ],
+    "setup": false,
+    "ability": "Each night*, choose a player: they die. You cannot die by execution, but may be exiled. The first player to speak your name each day might gain a vision tonight, but at a cost.",
+    "image": "https://icons.clocktowerleam.com/lleech.png"
+  },
+  {
+    "id": "asenathwaite",
+    "name": "Asenath Waite",
+    "edition": "mythos",
+    "team": "demon",
+    "firstNightReminder": "",
+    "otherNightReminder": "If a player became Asenath Waite today, show them the *YOU ARE* token, a thumbs down, then the Asenath Waite character token. Asenath Waite chooses a player. :reminder:",
+    "reminders": [
+      "Dead",
+      "Nominator",
+      "Once"
+    ],
+    "setup": false,
+    "ability": "Each night*, choose a player: they die. The first time you die by execution, the player that nominated you becomes Asenath Waite and turns evil.",
+    "image": "https://icons.clocktowerleam.com/shabaloth.png"
+  },
+  {
+    "id": "carlsanford",
+    "name": "Carl Sanford",
+    "edition": "mythos",
+    "team": "demon",
+    "firstNightReminder": "Give a finger signal.",
+    "otherNightReminder": "Give a finger signal.",
+    "reminders": [
+      "Is Carl Sanford"
+    ],
+    "setup": true,
+    "ability": "(Cultist) Each night, learn how many Cultists are in play. On your first night, choose a Ritual: gain that ability. [+1 Cultist]",
+    "image": "https://icons.clocktowerleam.com/po.png",
+    "special": [
+      {
+        "type": "reveal",
+        "name": "replace-character"
+      }
+    ]
+  },
+  {
+    "id": "riteoftheyellowsign",
+    "name": "Rite of the Yellow Sign",
+    "edition": "mythos",
+    "team": "demon",
+    "firstNightReminder": "",
+    "otherNightReminder": "Carl Sanford chooses a player. They become insane. :reminder: You may choose an insane player. They die. :reminder:",
+    "reminders": [
+      "Dead",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane",
+      "Insane"
+    ],
+    "setup": false,
+    "ability": "(Ritual) Each night*, choose a player: they become insane. One insane player might die. If all living good players are insane, evil wins.",
+    "image": "https://icons.clocktowerleam.com/mythos/riteoftheyellowsign.png",
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-disabled"
+      }
+    ]
+  },
+  {
+    "id": "dagonscall",
+    "name": "Dagon’s Call",
+    "edition": "mythos",
+    "team": "demon",
+    "firstNightReminder": "",
+    "otherNightReminder": "Carl Sanford chooses a player. Put Carl Sanford to sleep. Wake the target. Show the *THIS CHARACTER SELECTED YOU* token, and the Dagon’s Call token. The target makes a choice. :reminder: If the target turned evil, show them the *YOU ARE* info token, & a thumbs down.",
+    "reminders": [
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist",
+      "Cultist"
+    ],
+    "setup": false,
+    "ability": "(Ritual) Each night*, choose a player: they become a Cultist. They learn this and must choose to die or turn evil. If all living players are Cultists, evil wins.",
+    "image": "https://icons.clocktowerleam.com/mythos/dagonscall.png",
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-disabled"
+      }
+    ]
+  },
+  {
+    "id": "invocationofthegateway",
+    "name": "Invocation of the Gateway",
+    "edition": "mythos",
+    "team": "demon",
+    "firstNightReminder": "",
+    "otherNightReminder": "If the final minion died today or tonight, choose an alive player. Show them the *YOU ARE* & Demon tokens. Give a thumbs down. Put them to sleep. Wake the player that was previously Carl Sanford. Show them the *YOU ARE* token, their new character token, & a thumbs up. :reminder: Put them to sleep. Carl Sanford chooses a player. :reminder:",
+    "reminders": [
+      "Dead",
+      "Poisoned"
+    ],
+    "setup": false,
+    "ability": "(Ritual) Each night*, choose a player; they die. If all Minions are dead, one alive player becomes an evil Demon, you become a poisoned good Townsfolk.",
+    "image": "https://icons.clocktowerleam.com/mythos/invocationofthegateway.png",
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-disabled"
+      }
+    ]
+  }
+]
